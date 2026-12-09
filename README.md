@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="8-Bit Love GIF by PAC-MAN.gif" alt="Pixel art animation">
+  <img src="8-Bit Love GIF by PAC-MAN.gif" alt="Pixel art animation" width="1000" height="200">
 </p>
 <h1 align="center">Hi 👋, I'm YASH SALVI — welcome to life0fy-sh</h1>
 
