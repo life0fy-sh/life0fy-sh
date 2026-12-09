@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./assets/8-Bit Love GIF by PAC-MAN.gif" alt="Pixel art animation" width="240">
+</p>
 <h1 align="center">Hi 👋, I'm YASH SALVI — welcome to life0fy-sh</h1>
 
 <p align="center">
