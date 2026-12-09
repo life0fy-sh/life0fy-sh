@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm life0fy-sh</h1>
+<h1 align="center">Hi 👋, I'm YASH SALVI, Welcome to life0fy-sh</h1>
 
 <p align="center">
   I’m building <strong>SharEarn</strong> and exploring software development and machine learning.
