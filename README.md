@@ -26,7 +26,7 @@
 
 - 🔭 Currently working on **SharEarn**
 - 🌱 Learning and building with **Python, Java, Dart, Flutter, and Machine Learning**
-- 📫 Reach me: **Add your preferred contact or social link here**
+- 📫 Reach me: **yashsalvi1437@gmail.com**
 
 ---
 
